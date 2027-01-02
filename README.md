@@ -240,7 +240,7 @@ Useful resources and dependencies that are used in Evently.
 - [autoprefixer](https://www.npmjs.com/package/autoprefixer): ^10.6.2
 - [class-variance-authority](https://www.npmjs.com/package/class-variance-authority): ^0.7.1
 - [clsx](https://www.npmjs.com/package/clsx): ^2.1.1
-- [lucide-react](https://www.npmjs.com/package/lucide-react): ^0.574.0
+- [lucide-react](https://www.npmjs.com/package/lucide-react): ^1.96.0
 - [mongodb](https://www.npmjs.com/package/mongodb): ^6.3.0
 - [mongoose](https://www.npmjs.com/package/mongoose): ^8.9.5
 - [next](https://www.npmjs.com/package/next): 16.4.6
